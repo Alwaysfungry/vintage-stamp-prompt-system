@@ -1,4 +1,4 @@
-# Vintage Postage Stamp — 7 套一键超短 Prompt
+# Vintage Postage Stamp Prompts
 
 > 用法：上传任意图片后，任选一条直接复制给 AI。  
 > 默认原则：**最大程度保留原图内容与构图，只改变风格。**  
